@@ -1,0 +1,273 @@
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+ @media (max-width: 1440px) {
+  .navbar a{
+    font-size: 0.825rem;
+  }
+  .login-btn,
+  .register-btn{
+    font-size: 0.825rem;
+  }
+  .hero h1{
+    font-size: 2.7rem;
+  }
+  .hero-description{
+    font-size: 1rem;
+  }
+  .primary-btn,
+  .secondary-btn{
+    font-size: 0.825rem;
+  }
+  .button-line{
+    margin:  10px 5px;
+  }
+  .spin{
+    font-size: 1rem;
+  }
+  .section-heading1 h2{
+    font-size: 4rem;
+  }
+  .section-heading h2{
+    font-size: 4rem;
+  }
+  .work-step h3{
+    font-size: 1rem;
+  }
+  .wallet-card h3{
+    font-size: 0.925rem;
+  }
+  .game-card h3{
+    font-size: 0.925rem;
+  }
+  .game-button
+  .secondary-btn{
+    font-size: 0.825rem;
+  }
+  .like-box span{
+    width: 4vw;
+    font-size: 0.7rem;
+  }
+  .footer-decription p{
+    font-size: 0.825rem;
+  }
+  .footer-title{
+    font-size: 1.05rem;
+  }
+  .list-2{
+    font-size: 0.825rem;
+  }
+  .copyright{
+    font-size: 0.825rem;
+  }
+} 
+/* Large Laptops / Small Desktops (<= 1200px) */
+@media screen and (max-width: 1024px) {
+  .hero h1{
+    font-size: 2.2rem;
+  }
+  .hero-description{
+    font-size: 0.825rem;
+  }
+  .ca5{
+    top: 5.313vw;
+  }
+  .section-heading1 h2{
+    font-size: 3.5rem;
+  }
+  .section-heading h2{
+    font-size: 3.5rem;
+  }
+  .like-box span{
+    font-size: 0.7rem;
+  }
+  .footer-decription p{
+    font-size: 0.725rem;
+  }
+  .footer-title{
+    font-size: 1rem;
+  }
+  .list-2{
+    font-size: 0.725rem;
+  }
+  .copyright{
+    font-size: 0.725rem;
+  }
+  .fab-btn img{
+    width: 7vw;
+  }
+}
+
+/* Tablets / Small Laptops (<= 992px) */
+@media screen and (max-width: 768px) {
+   .menu-toggle {
+    display: block;
+  }
+  .navbar {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 25vw;
+    height: auto;
+  }
+  .navbar.active {
+    display: flex;
+    padding: 2vw;
+    left: 30vw;
+  }
+  .navbar ul{
+    flex-direction: column;
+  }
+  .login-btn,.register-btn, .primary-btn, .secondary-btn{
+    font-size: 0.725rem;
+  }
+  .hero h1{
+    font-size: 1.7rem;
+  }
+  .hero-description{
+    font-size: 0.625rem;
+  }
+  .ca5{
+    top: 5.313vw;
+  }
+  .spin{
+    font-size: 0.725rem;
+  }
+  .section-heading1 h2{
+    font-size: 3rem;
+    margin-top: -13vw;
+  }
+  .section-heading h2{
+    font-size: 3rem;
+  }
+  .work-step h3{
+    font-size: 0.725rem;
+  }
+  .wallet-card h3{
+    font-size: 0.725rem;
+  }
+  .game-card h3{
+    font-size: 0.725rem;
+  }
+  .game-button .secondary-btn{
+    font-size: 0.725rem;
+  }
+  .like-box span{
+    width: 5.5vw;
+    font-size: 0.5rem;
+  }
+  .footer-decription p{
+    font-size: 0.525rem;
+  }
+  .footer-title{
+    font-size: 0.7rem;
+  }
+  .list-2{
+    font-size: 0.525rem;
+  }
+  .copyright{
+    font-size: 0.525rem;
+  }
+  .fab-btn img{
+    width: 8.635vw;
+  }
+}
+/* Small Mobile Devices (<= 480px) */
+@media screen and (max-width: 480px) {
+  .header-right{
+    display: none;
+  }
+  .button-line{
+    margin: 4px;
+    width: 0.608vw;
+  }
+  .side-line{
+    margin: 4px 0;
+    width: 0.608vw;
+  }
+  .hero{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    height: 40vh;
+  }
+  .hero-content{
+    align-items: center;
+  }
+  .slider1{
+    align-items: center;
+  }
+  .spin{
+    font-size: 0.525rem;
+  }
+  .cards img{
+    width: 22vw;
+  }
+  .ca5{
+    top: 10vw;
+    width: 25vw;
+  }
+  .ca6{
+    width: 25vw;
+    left: 38vw;
+  }
+  .ca7{
+    top: -60vw;
+     width: 25vw;
+     left: 22vw;
+  }
+  .section-heading1 h2{
+    font-size: 2rem;
+  }
+  .section-heading h2{
+    font-size: 2rem;
+  }
+  .work-info{
+    display: flex;
+    flex-direction: column;
+  }
+  .work-arrow{
+    rotate: 90deg;
+    margin: 2vw;
+  }
+  .wallet-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+  }
+  .wallet-card{
+    width: 40vw;
+  }
+  .wallet-card img{
+    width: 30vw;
+    border: 20px solid rgba(255,255, 255, 0.12);
+  }
+  .game-grid{
+    display: flex;
+    flex-direction: column;
+  }
+  .like-box span{
+    width: 12.5vw;
+  }
+  .game-button .secondary-btn{
+    width: 40vw;
+  }
+  .footer-inner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer-decription p{
+    padding-bottom: 2vh;
+  }
+  .footer-list1{
+    display: flex;
+    flex-direction: column;
+    gap: 3.99vw;
+  }
+  .list{
+    margin-top: 1vh;
+  }
+  .fab-btn img{
+    width: 15vw;
+  }
+}
